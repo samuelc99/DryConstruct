@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dryconstruct.com.br/sitemap.xml
+Sitemap: https://www.dryconstruct.com.br/sitemap.xml

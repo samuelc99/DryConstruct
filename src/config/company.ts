@@ -8,7 +8,7 @@
 export const company = {
   name: 'Dry Construct',
   tagline: 'Execuções em construções a seco',
-  siteUrl: 'https://dryconstruct.com.br',
+  siteUrl: 'https://www.dryconstruct.com.br',
   location: {
     city: 'Curitiba',
     state: 'PR',

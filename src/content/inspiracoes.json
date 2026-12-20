@@ -1,0 +1,170 @@
+[
+  {
+    "id": "forro-rebaixado",
+    "title": "Forro rebaixado com rasgo de luz",
+    "category": "forros",
+    "description": "Rebaixo em drywall com rasgos de luz, spots embutidos e ar-condicionado integrado ao forro.",
+    "image": "forro-rebaixado-rasgo-luz",
+    "alt": "Sala com forro rebaixado em drywall, rasgo de luz linear, spots embutidos e painel de TV"
+  },
+  {
+    "id": "sanca-pe-direito",
+    "title": "Sanca iluminada no pé-direito duplo",
+    "category": "iluminacao",
+    "description": "Sanca com luz indireta contornando o forro e valorizando a altura do ambiente.",
+    "image": "sanca-pe-direito-duplo",
+    "alt": "Sala de pé-direito duplo com sanca de luz indireta no forro e cortinas altas"
+  },
+  {
+    "id": "estante-nichos",
+    "title": "Estante embutida com nichos iluminados",
+    "category": "paredes",
+    "description": "Nichos estruturados em drywall, com fita de LED embutida em cada prateleira.",
+    "image": "estante-nichos-iluminados",
+    "alt": "Estante branca embutida na parede com nichos iluminados por LED"
+  },
+  {
+    "id": "parede-molduras",
+    "title": "Parede com molduras clássicas",
+    "category": "molduras",
+    "description": "Molduras aplicadas sobre parede lisa, criando quadros e relevos de estilo clássico.",
+    "image": "parede-molduras-classicas",
+    "alt": "Parede branca com molduras clássicas em relevo e piso de madeira em espinha de peixe"
+  },
+  {
+    "id": "escritorio-divisorias",
+    "title": "Escritório com rebaixo e divisórias",
+    "category": "divisorias",
+    "description": "Forro rebaixado com luminárias lineares e salas fechadas por divisórias.",
+    "image": "escritorio-forro-divisorias",
+    "alt": "Escritório com forro rebaixado, luminárias lineares e divisórias de vidro"
+  },
+  {
+    "id": "quarto-desenho-luz",
+    "title": "Quarto com desenho de luz no forro",
+    "category": "iluminacao",
+    "description": "Recortes no forro e na parede da cabeceira com iluminação indireta em LED.",
+    "image": "quarto-desenho-luz",
+    "alt": "Quarto com forro e parede da cabeceira recortados, com linhas de luz indireta"
+  },
+  {
+    "id": "forro-lobby",
+    "title": "Forro com linhas de luz em lobby",
+    "category": "comerciais",
+    "description": "Forro liso com rasgos de luz lineares em uma área de recepção ampla.",
+    "image": "forro-lobby-iluminacao",
+    "alt": "Lobby comercial com forro claro, rasgos de luz lineares e parede ripada ao fundo"
+  },
+  {
+    "id": "steel-frame-estrutura",
+    "title": "Residência em estrutura de Steel Frame",
+    "category": "steel-frame",
+    "description": "Estrutura em perfis de aço galvanizado montada antes do fechamento em placas.",
+    "image": "steel-frame-estrutura-casa",
+    "alt": "Vista aérea de uma casa em construção com estrutura em perfis de aço"
+  },
+  {
+    "id": "forro-caixotao",
+    "title": "Forro em caixotão com boiserie",
+    "category": "molduras",
+    "description": "Forro com caixotões em relevo e paredes com meia-altura em boiserie.",
+    "image": "forro-caixotao-boiserie",
+    "alt": "Sala de jantar com forro em caixotão e paredes com molduras de meia-altura"
+  },
+  {
+    "id": "painel-tv-nichos",
+    "title": "Painel de TV com nichos iluminados",
+    "category": "paredes",
+    "description": "Parede de TV com painel e nichos laterais com iluminação embutida.",
+    "image": "painel-tv-nichos",
+    "alt": "Sala com painel de TV escuro e nichos laterais iluminados"
+  },
+  {
+    "id": "lobby-sanca",
+    "title": "Recepção com sanca e luz indireta",
+    "category": "iluminacao",
+    "description": "Rebaixo perimetral com luz indireta que destaca as paredes revestidas.",
+    "image": "lobby-sanca-iluminada",
+    "alt": "Recepção com forro rebaixado, sanca de luz indireta e poltronas"
+  },
+  {
+    "id": "forro-recortes",
+    "title": "Forro com recortes circulares",
+    "category": "forros",
+    "description": "Recortes circulares de diferentes tamanhos com iluminação embutida no forro liso.",
+    "image": "forro-recortes-circulares",
+    "alt": "Forro liso com recortes circulares iluminados de diferentes tamanhos"
+  },
+  {
+    "id": "quarto-molduras",
+    "title": "Quarto com molduras na parede",
+    "category": "molduras",
+    "description": "Quadros de moldura em parede clara, em contraste com uma cabeceira estofada.",
+    "image": "quarto-molduras-parede",
+    "alt": "Quarto com paredes brancas com molduras e cabeceira capitonê cinza"
+  },
+  {
+    "id": "parede-nichos-led",
+    "title": "Parede com nichos e perfil de LED",
+    "category": "paredes",
+    "description": "Nichos iluminados e perfil de LED vertical integrados à parede da sala.",
+    "image": "parede-nichos-perfil-led",
+    "alt": "Sala com parede de nichos iluminados, perfil de LED vertical e pendentes"
+  },
+  {
+    "id": "corredor-divisorias",
+    "title": "Corredor com salas em divisórias",
+    "category": "divisorias",
+    "description": "Divisórias de vidro e drywall organizando salas ao longo de um corredor.",
+    "image": "corredor-divisorias-vidro",
+    "alt": "Corredor corporativo com salas fechadas por divisórias de vidro e forro modular"
+  },
+  {
+    "id": "sala-painel",
+    "title": "Forro liso com spots embutidos",
+    "category": "forros",
+    "description": "Forro liso contínuo com pontos de luz embutidos em uma sala integrada.",
+    "image": "sala-painel-amadeirado",
+    "alt": "Sala integrada com forro liso, spots embutidos e parede revestida em madeira"
+  },
+  {
+    "id": "painel-tv-moldura",
+    "title": "Parede de TV emoldurada",
+    "category": "molduras",
+    "description": "Moldura contornando a parede da TV e forro com moldura de acabamento.",
+    "image": "painel-tv-moldura",
+    "alt": "Sala clara com parede de TV contornada por moldura dourada e forro com moldura"
+  },
+  {
+    "id": "escritorio-aneis",
+    "title": "Forro com luminárias circulares",
+    "category": "comerciais",
+    "description": "Forro escuro com luminárias em anel suspensas em um espaço de trabalho.",
+    "image": "escritorio-luminarias-circulares",
+    "alt": "Escritório com forro escuro e luminárias circulares suspensas"
+  },
+  {
+    "id": "escritorio-circular",
+    "title": "Escritório com recortes no forro",
+    "category": "divisorias",
+    "description": "Forro com recortes circulares iluminados e ambiente aberto ao lado de salas envidraçadas.",
+    "image": "escritorio-luminaria-circular",
+    "alt": "Escritório claro com recortes circulares iluminados no forro e plantas"
+  },
+  {
+    "id": "steel-frame-fachada",
+    "title": "Fachada residencial com volume revestido",
+    "category": "steel-frame",
+    "description": "Volume em balanço com revestimento, solução comum em construções a seco.",
+    "image": "steel-frame-fachada-residencial",
+    "alt": "Fachada residencial moderna com volume revestido em madeira e jardim frontal"
+  },
+  {
+    "id": "steel-frame-edificio",
+    "title": "Edifício em estrutura metálica leve",
+    "category": "steel-frame",
+    "description": "Pavimentos estruturados em perfis leves, prontos para o fechamento.",
+    "image": "estrutura-steel-frame-edificio",
+    "alt": "Edifício em construção com estrutura de perfis metálicos leves"
+  }
+]

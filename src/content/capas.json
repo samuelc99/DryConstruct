@@ -1,0 +1,20 @@
+{
+  "drywall": {
+    "id": "original-drywall",
+    "image": "drywall-comercial-forro-paredes",
+    "alt": "Ambiente comercial com forro e paredes em drywall durante o tratamento de juntas",
+    "real": true
+  },
+  "steel-frame": {
+    "id": "steel-frame-edificacao-comercial",
+    "image": "steel-frame-edificacao-comercial",
+    "alt": "Edificação com fechamento externo em placas durante o tratamento de juntas, em Curitiba",
+    "real": true
+  },
+  "forro-removivel": {
+    "id": "original-forro-removivel",
+    "image": "forro-removivel-instalacao",
+    "alt": "Forro removível com placas lisas e perfuradas instalado sobre estrutura metálica",
+    "real": true
+  }
+}

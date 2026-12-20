@@ -1,0 +1,197 @@
+@import '@fontsource-variable/manrope/wght.css';
+@import 'tailwindcss';
+
+/* ==================================================================
+   Dry Construct — Design System
+   Paleta, tipografia e espaçamento definidos no briefing de reformulação.
+   Espaçamentos: use somente a escala do Tailwind múltipla de 4px
+   (1=4, 2=8, 3=12, 4=16, 5=20, 6=24, 8=32, 10=40, 12=48, 16=64, 20=80, 24=96, 30=120).
+   ================================================================== */
+@theme {
+  --font-sans: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Azul-marinho */
+  --color-marinho-950: #0b2131;
+  --color-marinho-900: #102c40; /* principal */
+  --color-marinho-800: #173a52;
+  --color-marinho-700: #21496a;
+
+  /* Verde institucional */
+  --color-verde-400: #8bc255; /* hover */
+  --color-verde-500: #78b33f; /* principal */
+  --color-verde-700: #467a1f; /* verde para texto sobre fundo claro (contraste AA) */
+
+  /* Neutros */
+  --color-gesso: #f3f5f4; /* fundo neutro */
+  --color-borda: #e3e8e5;
+  --color-tinta: #263746; /* texto principal */
+  --color-tinta-suave: #64727d; /* texto secundário */
+
+  /* Escala tipográfica (desktop → mobile via clamp) */
+  --text-h1: clamp(2.125rem, 1.55rem + 1.9vw, 3.5rem); /* 34 → 56px */
+  --text-h1--line-height: 1.08;
+  --text-h1--letter-spacing: -0.025em;
+  --text-h1--font-weight: 700;
+  --text-h2: clamp(1.75rem, 1.35rem + 1.35vw, 2.625rem); /* 28 → 42px */
+  --text-h2--line-height: 1.15;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 700;
+  --text-h3: clamp(1.25rem, 1.15rem + 0.35vw, 1.5rem); /* 20 → 24px */
+  --text-h3--line-height: 1.25;
+  --text-h3--letter-spacing: -0.01em;
+  --text-h3--font-weight: 650;
+  --text-lead: clamp(1rem, 0.96rem + 0.2vw, 1.125rem); /* 16 → 18px */
+  --text-lead--line-height: 1.65;
+  --text-aux: 0.8125rem; /* 13px */
+  --text-aux--line-height: 1.5;
+  --text-btn: 0.875rem; /* 14px */
+  --text-btn--line-height: 1.2;
+
+  --ease-suave: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-tinta antialiased;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: inherit;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-verde-400);
+    color: var(--color-marinho-950);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-verde-500);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@layer components {
+  /* Container: 1240px máx.; margens laterais 20 → 32 → 40px */
+  .container-site {
+    width: calc(100% - 40px);
+    max-width: 1240px;
+    margin-inline: auto;
+  }
+  @media (min-width: 768px) {
+    .container-site {
+      width: calc(100% - 64px);
+    }
+  }
+  @media (min-width: 1024px) {
+    .container-site {
+      width: calc(100% - 80px);
+    }
+  }
+
+  /* Ritmo vertical das seções: 64 → 80 → 96px */
+  .secao {
+    padding-block: 4rem;
+  }
+  @media (min-width: 768px) {
+    .secao {
+      padding-block: 5rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .secao {
+      padding-block: 6rem;
+    }
+  }
+
+  /* Rótulo de seção (identificador verde) */
+  .rotulo {
+    @apply inline-flex items-center gap-3 text-aux font-bold tracking-[0.12em] text-verde-700 uppercase;
+  }
+  .rotulo::before {
+    content: '';
+    @apply block h-0.5 w-6 bg-verde-500;
+  }
+  .rotulo-claro {
+    @apply text-verde-400;
+  }
+
+  /* Textura arquitetônica: linhas verticais finas, baixa opacidade */
+  .textura-linhas {
+    background-image: repeating-linear-gradient(
+      to right,
+      transparent 0,
+      transparent calc(var(--passo, 88px) - 1px),
+      rgb(255 255 255 / 0.045) calc(var(--passo, 88px) - 1px),
+      rgb(255 255 255 / 0.045) var(--passo, 88px)
+    );
+  }
+
+  .link-acao {
+    @apply inline-flex items-center gap-2 text-btn font-semibold text-verde-700 transition-colors duration-200 hover:text-marinho-900;
+  }
+
+  /* Zoom suave em imagens dentro de .group */
+  .img-zoom {
+    @apply transition-transform duration-300 ease-[var(--ease-suave)] group-hover:scale-[1.04];
+  }
+}
+
+/* ------------------------------------------------------------------
+   Entrada suave das seções (ativada por JS; sem JS o conteúdo aparece)
+   ------------------------------------------------------------------ */
+.js-reveal [data-reveal] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 300ms var(--ease-suave),
+    transform 300ms var(--ease-suave);
+}
+.js-reveal [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes surgir {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.anim-surgir {
+  animation: surgir 300ms var(--ease-suave) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .js-reveal [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

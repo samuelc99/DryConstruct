@@ -1,0 +1,404 @@
+{
+  "drywall-comercial-forro-paredes": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-01": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-02": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-03": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-04": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-05": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-06": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-07": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-08": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-09": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-10": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.7778
+  },
+  "drywall-obra-11": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-12": {
+    "widths": [
+      480,
+      960
+    ],
+    "ratio": 0.75
+  },
+  "drywall-obra-13": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "drywall-obra-14": {
+    "widths": [
+      480,
+      960
+    ],
+    "ratio": 0.75
+  },
+  "drywall-obra-15": {
+    "widths": [
+      480,
+      719
+    ],
+    "ratio": 0.5617
+  },
+  "drywall-obra-16": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "forro-removivel-instalacao": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.3333
+  },
+  "steel-frame-ampliacao-residencial": {
+    "widths": [
+      480,
+      800
+    ],
+    "ratio": 1.3333
+  },
+  "steel-frame-edificacao-comercial": {
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "comercial-escritorio-aberto": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.4993
+  },
+  "corredor-divisorias-vidro": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.5004
+  },
+  "escritorio-forro-divisorias": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.4006
+  },
+  "escritorio-luminaria-circular": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.5004
+  },
+  "escritorio-luminarias-circulares": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.6
+  },
+  "estante-nichos-iluminados": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.6667
+  },
+  "estrutura-steel-frame-edificio": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.8241
+  },
+  "fachada-volumes-brancos": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.6629
+  },
+  "forro-caixotao-boiserie": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.4993
+  },
+  "forro-corredor-corporativo": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.4981
+  },
+  "forro-lobby-iluminacao": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.5004
+  },
+  "forro-rebaixado-rasgo-luz": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.3333
+  },
+  "forro-recortes-circulares": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.6667
+  },
+  "lobby-sanca-iluminada": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.5004
+  },
+  "painel-tv-moldura": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.7499
+  },
+  "painel-tv-nichos": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.8
+  },
+  "parede-drywall-montagem": {
+    "widths": [
+      480,
+      960,
+      1050
+    ],
+    "ratio": 2.0192
+  },
+  "parede-molduras-classicas": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.6676
+  },
+  "parede-nichos-perfil-led": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.7508
+  },
+  "projeto-planejamento": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.7778
+  },
+  "quarto-desenho-luz": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.4981
+  },
+  "quarto-molduras-parede": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.4981
+  },
+  "quarto-paineis-frisos": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.5004
+  },
+  "rasgo-luz-spot": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.7499
+  },
+  "sala-estar-luz-natural": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.3333
+  },
+  "sala-painel-amadeirado": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.4706
+  },
+  "sanca-pe-direito-duplo": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 0.6667
+  },
+  "steel-frame-casa-contemporanea": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.5004
+  },
+  "steel-frame-estrutura-casa": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.7778
+  },
+  "steel-frame-fachada-residencial": {
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "ratio": 1.1926
+  },
+  "logo": {
+    "widths": [
+      553
+    ],
+    "ratio": 3.4562
+  }
+}

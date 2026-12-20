@@ -1,0 +1,129 @@
+{
+  "drywall": [
+    {
+      "id": "drywall-obra-01",
+      "image": "drywall-obra-01",
+      "alt": "Ambiente de pé-direito duplo com forro e paredes em drywall e grande abertura, durante o tratamento de juntas",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-02",
+      "image": "drywall-obra-02",
+      "alt": "Sala de pé-direito duplo com painel em drywall já tratado e escada helicoidal",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-03",
+      "image": "drywall-obra-03",
+      "alt": "Residência em obra com forro de beiral em chapas resistentes à umidade",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-04",
+      "image": "drywall-obra-04",
+      "alt": "Ambiente de pé-direito alto com paredes em drywall durante o tratamento de juntas",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-05",
+      "image": "drywall-obra-05",
+      "alt": "Grande vão com forro e paredes em drywall e andaime montado para o tratamento de juntas",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-06",
+      "image": "drywall-obra-06",
+      "alt": "Forro e paredes em drywall em ambiente de pé-direito alto, com andaime",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-07",
+      "image": "drywall-obra-07",
+      "alt": "Forro em drywall visto de baixo, com juntas e parafusos tratados",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-08",
+      "image": "drywall-obra-08",
+      "alt": "Pé-direito duplo com forro em drywall e escada metálica, visto do mezanino",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-09",
+      "image": "drywall-obra-09",
+      "alt": "Estrutura metálica do forro e parede em drywall em ambiente de grande altura",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-10",
+      "image": "drywall-obra-10",
+      "alt": "Ambiente interno com paredes e forro em drywall, iluminação instalada e acabamento em andamento",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-11",
+      "image": "drywall-obra-11",
+      "alt": "Área externa coberta com forro em chapas resistentes à umidade",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-12",
+      "image": "drywall-obra-12",
+      "alt": "Painel em drywall do piso ao teto em sala de pé-direito duplo",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-13",
+      "image": "drywall-obra-13",
+      "alt": "Residência em construção com beirais e forro externo em chapas resistentes à umidade",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-14",
+      "image": "drywall-obra-14",
+      "alt": "Fachada de residência com forro de beiral em chapas de drywall",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-15",
+      "image": "drywall-obra-15",
+      "alt": "Corredor com forro em drywall durante o tratamento de juntas",
+      "real": true
+    },
+    {
+      "id": "drywall-obra-16",
+      "image": "drywall-obra-16",
+      "alt": "Paredes em drywall com juntas tratadas e forro com luminárias embutidas",
+      "real": true
+    }
+  ],
+  "steel-frame": [
+    {
+      "id": "steel-frame-edificacao-comercial",
+      "image": "steel-frame-edificacao-comercial",
+      "alt": "Edificação com fechamento externo em placas durante o tratamento de juntas, em Curitiba",
+      "real": true
+    },
+    {
+      "id": "steel-frame-ampliacao-residencial",
+      "image": "steel-frame-ampliacao-residencial",
+      "alt": "Ampliação em construção a seco no terraço de um edifício residencial",
+      "real": true
+    },
+    {
+      "id": "steel-frame-mxw8wvr0-8966e8",
+      "image": "steel-frame-mxw8wvr0-8966e8",
+      "alt": "Estrutura do telhado de steel",
+      "real": true,
+      "upload": {
+        "widths": [
+          480,
+          900
+        ],
+        "ratio": 0.5625,
+        "format": "webp"
+      }
+    }
+  ],
+  "forro-removivel": []
+}

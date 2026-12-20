@@ -18,7 +18,7 @@ npm run admin:senha -- "senha"   # gera o hash da senha do painel ADD
 ## Painel ADD (fotos das galerias)
 
 As galerias de Serviços e as Inspirações podem ser editadas pelo próprio site (botão **ADD**; a imagem principal de cada serviço, pelo botão **Trocar imagem**,
-com e-mail e senha). Instruções de uso e de publicação na Vercel: **[PAINEL.md](PAINEL.md)**.
+com usuário e senha). Instruções de uso e de publicação na Vercel: **[PAINEL.md](PAINEL.md)**.
 
 ## Antes de publicar
 

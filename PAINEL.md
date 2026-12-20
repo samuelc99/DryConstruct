@@ -8,7 +8,7 @@ O botão **ADD** aparece no fim das galerias:
 | Serviços → Steel Frame e Forros removíveis | direto no fim da galeria (enquanto tiverem só 2 fotos); depois, ao clicar em "Mostrar mais fotos" |
 | Projetos → Inspirações | depois de clicar em "Ver todas as inspirações" (ou ao escolher uma categoria) |
 
-1. Clique em **ADD**, informe o e-mail e a senha do administrador.
+1. Clique em **ADD**, informe o usuário e a senha do administrador.
 2. Escolha as fotos (até 12 por vez), escreva uma descrição para cada uma e envie.
    Nas inspirações, informe também o título e a categoria.
 3. Com o login feito, cada foto mostra uma **lixeira** para removê-la. A barra
@@ -60,7 +60,7 @@ do celular vira cerca de 250 KB, em três tamanhos (480, 960 e 1600 px).
 
    | Variável | Valor |
    |---|---|
-   | `ADMIN_EMAIL` | o e-mail de acesso ao painel |
+   | `ADMIN_USER` | o usuário de acesso ao painel (ex.: `dryconstruct.jeff`) |
    | `ADMIN_PASSWORD_HASH` | o valor gerado no passo 3 |
    | `ADMIN_SESSION_SECRET` | o valor gerado no passo 3 |
    | `GITHUB_TOKEN` | o token do passo 4 |
@@ -75,16 +75,12 @@ Redeploy.
 ## Testar no computador
 
 `npm run dev` já atende o painel. Sem `GITHUB_TOKEN`, as alterações vão direto para os arquivos
-do projeto (e a página recarrega sozinha). O arquivo `.env.local` (fora do Git) tem uma
-**conta de teste** — troque antes de usar a sério:
-
-```
-ADMIN_EMAIL=admin@teste.local      senha: teste-painel-123
-```
+do projeto (e a página recarrega sozinha). O arquivo `.env.local` (fora do Git, nunca é enviado ao GitHub)
+guarda o usuário e o hash da senha usados no computador.
 
 ## Segurança
 
-- E-mail e senha conferidos no servidor; a senha é guardada só como hash (scrypt).
+- Usuário e senha conferidos no servidor; a senha é guardada só como hash (scrypt).
 - A sessão expira em 8 horas e é assinada (não dá para forjar).
 - 5 senhas erradas seguidas bloqueiam novas tentativas daquele endereço por 15 minutos.
 - O servidor só aceita imagens de verdade (WebP/JPG), em galerias conhecidas, com tamanho

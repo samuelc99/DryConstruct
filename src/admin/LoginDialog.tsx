@@ -13,21 +13,21 @@ interface LoginDialogProps {
 }
 
 export function LoginDialog({ onSuccess, onClose }: LoginDialogProps) {
-  const [email, setEmail] = useState('');
+  const [user, setUser] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
 
   async function submit(e: FormEvent) {
     e.preventDefault();
-    if (!email.trim() || !password) {
-      setError('Informe o e-mail e a senha.');
+    if (!user.trim() || !password) {
+      setError('Informe o usuário e a senha.');
       return;
     }
     setBusy(true);
     setError('');
     try {
-      onSuccess(await login(email, password));
+      onSuccess(await login(user, password));
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Não foi possível entrar.');
       setBusy(false);
@@ -42,15 +42,18 @@ export function LoginDialog({ onSuccess, onClose }: LoginDialogProps) {
       </p>
       <form onSubmit={submit} noValidate className="mt-5 space-y-4">
         <div>
-          <label htmlFor="painel-email" className="mb-1.5 block text-sm font-semibold text-marinho-900">
-            E-mail
+          <label htmlFor="painel-usuario" className="mb-1.5 block text-sm font-semibold text-marinho-900">
+            Usuário
           </label>
           <input
-            id="painel-email"
-            type="email"
+            id="painel-usuario"
+            type="text"
             autoComplete="username"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
+            value={user}
+            onChange={(e) => setUser(e.target.value)}
             className={inputCls}
             autoFocus
           />

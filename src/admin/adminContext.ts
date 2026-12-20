@@ -6,7 +6,7 @@ export type Pending<T> = T & { preview?: string };
 
 export interface AdminApi {
   isAdmin: boolean;
-  /** Abre o envio de fotos (pede e-mail e senha antes, se precisar). */
+  /** Abre o envio de fotos (pede usuário e senha antes, se precisar). */
   openAdd: (collection: Collection, defaults?: { category?: string }) => void;
   /** Remove um item, depois de confirmar com o usuário. */
   remove: (collection: Collection, id: string, label: string) => void;

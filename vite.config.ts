@@ -11,12 +11,14 @@ function devApi(): Plugin {
     name: 'dry-dev-api',
     apply: 'serve',
     configureServer(server) {
-      const env = loadEnv(server.config.mode, process.cwd(), '')
-      for (const [key, value] of Object.entries(env)) process.env[key] ??= value
+      // O .env.local é relido a cada requisição, para uma troca de usuário/senha valer
+      // sem reiniciar o npm run dev.
+      const refreshEnv = () => Object.assign(process.env, loadEnv(server.config.mode, process.cwd(), ''))
 
       server.middlewares.use(async (req, res, next) => {
         const url = req.url ?? ''
         if (!url.startsWith('/api/')) return next()
+        refreshEnv()
         const route = url.split('?')[0].slice('/api/'.length)
         if (!/^[a-z-]+$/.test(route)) {
           res.statusCode = 404

@@ -41,8 +41,8 @@ async function post<T>(url: string, body: unknown, token?: string): Promise<T> {
   return data;
 }
 
-export function login(email: string, password: string): Promise<Session> {
-  return post<Session>('/api/login', { email, password });
+export function login(user: string, password: string): Promise<Session> {
+  return post<Session>('/api/login', { user, password });
 }
 
 export interface SendResult {

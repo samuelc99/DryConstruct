@@ -5,7 +5,7 @@ import { createHmac, randomBytes, scryptSync, timingSafeEqual } from 'node:crypt
  *
  * Variáveis de ambiente (configure na Vercel em Settings → Environment Variables,
  * ou em .env.local para testar no computador):
- *   ADMIN_EMAIL           e-mail de acesso
+ *   ADMIN_USER            usuário de acesso (ex.: dryconstruct.jeff; não diferencia maiúsculas)
  *   ADMIN_PASSWORD_HASH   hash da senha, gerado com `npm run admin:senha -- "sua senha"`
  *   ADMIN_SESSION_SECRET  texto aleatório longo (32+ caracteres), assina as sessões
  *
@@ -39,9 +39,9 @@ function sign(payload: string): string {
   return createHmac('sha256', secret()).update(payload).digest('base64url');
 }
 
-export function createSession(email: string): { token: string; expires: number } {
+export function createSession(user: string): { token: string; expires: number } {
   const expires = Date.now() + SESSION_HOURS * 3600_000;
-  const payload = Buffer.from(JSON.stringify({ sub: email, exp: expires })).toString('base64url');
+  const payload = Buffer.from(JSON.stringify({ sub: user, exp: expires })).toString('base64url');
   return { token: `${payload}.${sign(payload)}`, expires };
 }
 
@@ -60,11 +60,11 @@ export function verifySession(header: string | null): boolean {
   }
 }
 
-export function adminCredentials(): { email: string; hash: string } {
-  const email = (process.env.ADMIN_EMAIL ?? '').trim().toLowerCase();
+export function adminCredentials(): { user: string; hash: string } {
+  const user = (process.env.ADMIN_USER ?? '').trim().toLowerCase();
   const hash = (process.env.ADMIN_PASSWORD_HASH ?? '').trim();
-  if (!email || !hash) throw new ConfigError('ADMIN_EMAIL ou ADMIN_PASSWORD_HASH não configurados.');
-  return { email, hash };
+  if (!user || !hash) throw new ConfigError('ADMIN_USER ou ADMIN_PASSWORD_HASH não configurados.');
+  return { user, hash };
 }
 
 /** Erro de configuração do servidor (variável de ambiente faltando). */

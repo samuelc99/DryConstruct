@@ -138,6 +138,36 @@
         "ratio": 0.75,
         "format": "jpg"
       }
+    },
+    {
+      "id": "steel-frame-mxy21l0j-22ddaf",
+      "image": "steel-frame-mxy21l0j-22ddaf",
+      "alt": "Forro Drywall",
+      "real": true,
+      "upload": {
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "ratio": 0.75,
+        "format": "jpg"
+      }
+    },
+    {
+      "id": "steel-frame-mxy21l0k-00cbeb",
+      "image": "steel-frame-mxy21l0k-00cbeb",
+      "alt": "Beiral Glasrocx",
+      "real": true,
+      "upload": {
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "ratio": 1.3333,
+        "format": "jpg"
+      }
     }
   ],
   "forro-removivel": []

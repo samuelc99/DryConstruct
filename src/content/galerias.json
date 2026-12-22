@@ -123,6 +123,21 @@
         "ratio": 0.5625,
         "format": "webp"
       }
+    },
+    {
+      "id": "steel-frame-mxy21g3d-553d8d",
+      "image": "steel-frame-mxy21g3d-553d8d",
+      "alt": "Forro Drywall",
+      "real": true,
+      "upload": {
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "ratio": 0.75,
+        "format": "jpg"
+      }
     }
   ],
   "forro-removivel": []

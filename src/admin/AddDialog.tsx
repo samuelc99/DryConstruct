@@ -273,7 +273,7 @@ export function AddDialog({ collection, token, defaultCategory, existing, onSent
                           className="mt-0.5 size-5 shrink-0 accent-verde-700"
                         />
                         <span>
-                          Obra executada pela Dry Construct
+                          Obra executada pela Dryconstruct
                           <span className="block text-xs text-tinta-suave">Desmarque se for imagem ilustrativa</span>
                         </span>
                       </label>

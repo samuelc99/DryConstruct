@@ -39,7 +39,7 @@ export interface GalleryItem {
   /** Nome da imagem: do pipeline (public/images) ou, com `upload`, de public/uploads */
   image: string;
   alt: string;
-  /** true = obra executada pela Dry Construct; false = imagem ilustrativa */
+  /** true = obra executada pela Dryconstruct; false = imagem ilustrativa */
   real: boolean;
   upload?: UploadInfo;
 }

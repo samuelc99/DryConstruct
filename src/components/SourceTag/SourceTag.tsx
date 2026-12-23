@@ -12,7 +12,7 @@ export function SourceTag({ real, className = '' }: SourceTagProps) {
       } ${className}`}
     >
       <span aria-hidden="true" className={`size-1.5 rounded-full ${real ? 'bg-verde-400' : 'bg-tinta-suave'}`} />
-      {real ? 'Obra Dry Construct' : 'Imagem ilustrativa'}
+      {real ? 'Obra Dryconstruct' : 'Imagem ilustrativa'}
     </span>
   );
 }

@@ -11,7 +11,7 @@ export function mailtoLink(subject: string, body: string): string {
 }
 
 export const defaultWhatsappMessage =
-  'Olá! Vim pelo site da Dry Construct e gostaria de mais informações.';
+  'Olá! Vim pelo site da Dryconstruct e gostaria de mais informações.';
 
 export interface QuoteRequest {
   name: string;
@@ -40,5 +40,5 @@ export function formatQuoteMessage(data: QuoteRequest): string {
 }
 
 export function inspirationMessage(title: string, category: string): string {
-  return `Olá! Vi a inspiração "${title}" (${category}) no site da Dry Construct e quero algo parecido. Podem me ajudar com um orçamento?`;
+  return `Olá! Vi a inspiração "${title}" (${category}) no site da Dryconstruct e quero algo parecido. Podem me ajudar com um orçamento?`;
 }

@@ -56,7 +56,7 @@ export function Services() {
     <>
       <Seo
         title="Serviços: Drywall, Steel Frame e Forros Removíveis"
-        description="Paredes, divisórias, forros e revestimentos em drywall, construções em Steel Frame e instalação de forros removíveis, com materiais e execução pela Dry Construct."
+        description="Paredes, divisórias, forros e revestimentos em drywall, construções em Steel Frame e instalação de forros removíveis, com materiais e execução pela Dryconstruct."
         path={paths.services}
       />
 
@@ -106,7 +106,7 @@ export function Services() {
         upload={zoom?.upload}
         preview={zoom?.preview}
         alt={zoom?.alt ?? ''}
-        caption={zoom && (zoom.real ? 'Obra executada pela Dry Construct.' : 'Imagem ilustrativa.')}
+        caption={zoom && (zoom.real ? 'Obra executada pela Dryconstruct.' : 'Imagem ilustrativa.')}
         onClose={() => setZoom(null)}
       />
     </>
@@ -255,6 +255,10 @@ function ServiceSection({ service: s, reverse, tinted, onZoom }: ServiceSectionP
             )}
             {showAdd && <AddButton onClick={() => admin.openAdd(s.id)} target={`galeria ${s.name}`} />}
           </div>
+        )}
+        {/* Galeria vazia: para o visitante só aparece o ADD discreto (que pede o login) */}
+        {gallery.length === 0 && !admin.isAdmin && (
+          <AddButton onClick={() => admin.openAdd(s.id)} target={`galeria ${s.name}`} />
         )}
       </div>
     </section>

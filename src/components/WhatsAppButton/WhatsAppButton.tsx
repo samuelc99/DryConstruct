@@ -8,7 +8,7 @@ export function WhatsAppButton() {
       href={whatsappLink(defaultWhatsappMessage)}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Conversar com a Dry Construct pelo WhatsApp"
+      aria-label="Conversar com a Dryconstruct pelo WhatsApp"
       className="group fixed right-4 bottom-4 z-40 flex size-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_6px_20px_-4px_rgb(12_29_42/0.45)] transition-transform duration-200 hover:scale-105 sm:right-6 sm:bottom-6 sm:size-15"
     >
       <WhatsAppIcon className="size-7 sm:size-8" />

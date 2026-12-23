@@ -41,7 +41,7 @@ export function Contact() {
     <>
       <Seo
         title="Contato e Orçamento"
-        description="Solicite um orçamento de Drywall, Steel Frame ou forro removível. Fale com a Dry Construct pelo WhatsApp ou por e-mail."
+        description="Solicite um orçamento de Drywall, Steel Frame ou forro removível. Fale com a Dryconstruct pelo WhatsApp ou por e-mail."
         path={paths.contact}
       />
 

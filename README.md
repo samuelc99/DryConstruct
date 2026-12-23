@@ -1,6 +1,6 @@
-# Dry Construct — site institucional
+# Dryconstruct — site institucional
 
-Site da Dry Construct (Drywall, Steel Frame e forros removíveis — Curitiba/PR).
+Site da Dryconstruct (Drywall, Steel Frame e forros removíveis — Curitiba/PR).
 React 19 + TypeScript + Vite + Tailwind CSS 4 + React Router + Lucide.
 
 ## Comandos
@@ -76,7 +76,7 @@ src/
 ### Fotos reais × ilustrativas
 
 As obras reais ficam só em `assets-src/obras/` e `src/data/projects.ts`. No site, cada imagem
-de serviço tem um selo "Obra Dry Construct" ou "Imagem ilustrativa", e a galeria de Inspirações
+de serviço tem um selo "Obra Dryconstruct" ou "Imagem ilustrativa", e a galeria de Inspirações
 avisa que mostra referências, não obras da empresa. Mantenha essa separação ao adicionar fotos.
 
 ### Trocar ou adicionar uma imagem

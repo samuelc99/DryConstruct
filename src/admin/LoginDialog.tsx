@@ -38,7 +38,7 @@ export function LoginDialog({ onSuccess, onClose }: LoginDialogProps) {
     <Modal title="Área do administrador" onClose={onClose} locked={busy}>
       <p className="flex items-start gap-2 text-sm text-tinta-suave">
         <Lock className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-        Acesso restrito à equipe Dry Construct, para adicionar ou remover fotos.
+        Acesso restrito à equipe Dryconstruct, para adicionar ou remover fotos.
       </p>
       <form onSubmit={submit} noValidate className="mt-5 space-y-4">
         <div>

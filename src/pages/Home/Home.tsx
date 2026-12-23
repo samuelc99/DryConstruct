@@ -33,7 +33,7 @@ export function Home() {
   return (
     <>
       <Seo
-        title="Dry Construct | Drywall e Steel Frame em Curitiba"
+        title="Dryconstruct | Drywall e Steel Frame em Curitiba"
         description="Construção a seco com qualidade do início ao acabamento: fornecimento de materiais e execução completa em Drywall, Steel Frame e forros removíveis em Curitiba – PR."
         path={paths.home}
       />
@@ -90,13 +90,13 @@ export function Home() {
         <div className="container-site">
           <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
             <div data-reveal className="lg:col-span-6">
-              <p className="rotulo">Sobre a Dry Construct</p>
+              <p className="rotulo">Sobre a Dryconstruct</p>
               <h2 id="sobre-titulo" className="mt-5 text-h2 text-marinho-900">
                 Material e mão de obra com um único responsável.
               </h2>
               <div className="mt-6 space-y-4 text-tinta-suave">
                 <p>
-                  A Dry Construct atua em Curitiba com Drywall, Steel Frame e forros removíveis. Cuidamos do
+                  A Dryconstruct atua em Curitiba com Drywall, Steel Frame e forros removíveis. Cuidamos do
                   fornecimento dos materiais e da execução do serviço, para que o seu projeto avance com organização,
                   do planejamento ao acabamento.
                 </p>
@@ -125,13 +125,13 @@ export function Home() {
                 <div className="aspect-[4/3] overflow-hidden rounded-md">
                   <ResponsiveImage
                     name="steel-frame-ampliacao-residencial"
-                    alt="Ampliação em construção a seco no terraço de um edifício residencial, obra da Dry Construct"
+                    alt="Ampliação em construção a seco no terraço de um edifício residencial, obra da Dryconstruct"
                     sizes="260px"
                     className="size-full object-cover"
                   />
                 </div>
                 <figcaption className="px-1 pt-2 pb-1 text-aux font-semibold text-marinho-900">
-                  Obra Dry Construct
+                  Obra Dryconstruct
                 </figcaption>
               </figure>
             </div>

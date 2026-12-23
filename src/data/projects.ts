@@ -2,7 +2,7 @@ import type { ImageName } from './images';
 import type { ServiceId } from './services';
 
 /**
- * Obras efetivamente executadas pela Dry Construct.
+ * Obras efetivamente executadas pela Dryconstruct.
  * Fotografias recuperadas do site antigo (dryconstruct.com.br, via Web Archive).
  *
  * Para adicionar uma obra: coloque as fotos em assets-src/obras/, rode `npm run images`

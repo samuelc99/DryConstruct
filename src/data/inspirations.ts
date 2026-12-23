@@ -3,7 +3,7 @@ import { inspirationCategories, type Inspiration, type InspirationCategoryId } f
 
 /**
  * Galeria de INSPIRAÇÕES — imagens de referência (Pexels e Unsplash, licenças livres para uso comercial).
- * Não são obras executadas pela Dry Construct. Créditos em assets-src/ilustrativas/CREDITOS.md.
+ * Não são obras executadas pela Dryconstruct. Créditos em assets-src/ilustrativas/CREDITOS.md.
  *
  * O conteúdo fica em src/content/inspiracoes.json e pode ser editado pelo painel (botão ADD).
  * As categorias são organizadas pelo TIPO DE SOLUÇÃO (forro, sanca, parede, moldura, divisória,

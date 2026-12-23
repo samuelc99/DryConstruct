@@ -1,7 +1,7 @@
 /**
  * Gera versões WebP responsivas das imagens em assets-src/ para public/images/.
  *
- *   assets-src/obras/         -> fotografias reais de obras da Dry Construct
+ *   assets-src/obras/         -> fotografias reais de obras da Dryconstruct
  *   assets-src/ilustrativas/  -> imagens de referência (Unsplash / banco de imagens)
  *   assets-src/brand/         -> logotipo e símbolo
  *
@@ -64,6 +64,7 @@ if (fs.existsSync(brand)) {
     await sharp(sym).resize(192).png().toFile(path.join(ROOT, 'public', 'icon-192.png'));
     await sharp(sym).resize(180).flatten({ background: '#ffffff' }).png().toFile(path.join(ROOT, 'public', 'apple-touch-icon.png'));
     await sharp(sym).resize(48).png().toFile(path.join(ROOT, 'public', 'favicon.png'));
+    await writeIco(sym, path.join(ROOT, 'public', 'favicon.ico'));
   }
   const logoMeta = await sharp(path.join(OUT, 'logo-dry-construct.png')).metadata();
   manifest['logo'] = { widths: [logoMeta.width], ratio: +(logoMeta.width / logoMeta.height).toFixed(4) };
@@ -85,3 +86,25 @@ fs.writeFileSync(
   JSON.stringify(manifest, null, 2) + '\n',
 );
 console.log('Manifesto gravado em src/data/image-manifest.json');
+
+/** favicon.ico com o símbolo em 16, 32 e 48 px (PNGs dentro do .ico, aceito por todos os navegadores e pelo Google). */
+async function writeIco(src, dest) {
+  const sizes = [16, 32, 48];
+  const pngs = await Promise.all(sizes.map((s) => sharp(src).resize(s, s).png().toBuffer()));
+  const header = Buffer.alloc(6 + 16 * sizes.length);
+  header.writeUInt16LE(0, 0);
+  header.writeUInt16LE(1, 2);
+  header.writeUInt16LE(sizes.length, 4);
+  let offset = header.length;
+  sizes.forEach((s, i) => {
+    const e = 6 + 16 * i;
+    header.writeUInt8(s, e);
+    header.writeUInt8(s, e + 1);
+    header.writeUInt16LE(1, e + 4);
+    header.writeUInt16LE(32, e + 6);
+    header.writeUInt32LE(pngs[i].length, e + 8);
+    header.writeUInt32LE(offset, e + 12);
+    offset += pngs[i].length;
+  });
+  fs.writeFileSync(dest, Buffer.concat([header, ...pngs]));
+}

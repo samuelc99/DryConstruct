@@ -38,7 +38,7 @@ export function About() {
     <>
       <Seo
         title="A Empresa"
-        description="Conheça a Dry Construct: construção a seco em Curitiba com fornecimento de materiais e execução completa em Drywall, Steel Frame e forros removíveis."
+        description="Conheça a Dryconstruct: construção a seco em Curitiba com fornecimento de materiais e execução completa em Drywall, Steel Frame e forros removíveis."
         path={paths.about}
       />
 
@@ -48,8 +48,8 @@ export function About() {
         highlight="construções a seco"
         intro="Fornecimento de materiais e mão de obra especializada em Drywall, Steel Frame e forros removíveis, em Curitiba."
         image="steel-frame-edificacao-comercial"
-        imageAlt="Edificação em construção a seco executada pela Dry Construct em Curitiba"
-        imageNote="Obra Dry Construct"
+        imageAlt="Edificação em construção a seco executada pela Dryconstruct em Curitiba"
+        imageNote="Obra Dryconstruct"
       />
 
       {/* QUEM SOMOS */}
@@ -63,7 +63,7 @@ export function About() {
           </div>
           <div data-reveal className="space-y-4 text-lead text-tinta-suave lg:col-span-7 lg:pt-10">
             <p>
-              A Dry Construct é uma empresa de Curitiba especializada em construção a seco. Trabalhamos com sistemas
+              A Dryconstruct é uma empresa de Curitiba especializada em construção a seco. Trabalhamos com sistemas
               que substituem a alvenaria convencional em paredes, forros e estruturas, com obras mais limpas e
               organizadas.
             </p>
@@ -165,7 +165,7 @@ export function About() {
           <div data-reveal className="max-w-2xl">
             <p className="rotulo">Diferenciais</p>
             <h2 id="dif-titulo" className="mt-5 text-h2 text-marinho-900">
-              O que você encontra na Dry Construct
+              O que você encontra na Dryconstruct
             </h2>
           </div>
           <DifferentialsStrip className="mt-12" />

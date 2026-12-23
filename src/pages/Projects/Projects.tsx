@@ -73,7 +73,7 @@ export function Projects() {
     <>
       <Seo
         title="Projetos e Inspirações"
-        description="Veja obras de Drywall, Steel Frame e forros removíveis executadas pela Dry Construct e encontre inspirações de forros, sancas, paredes, molduras, divisórias e fachadas."
+        description="Veja obras de Drywall, Steel Frame e forros removíveis executadas pela Dryconstruct e encontre inspirações de forros, sancas, paredes, molduras, divisórias e fachadas."
         path={paths.projects}
       />
 
@@ -107,7 +107,7 @@ export function Projects() {
               </h2>
             </div>
             <p className="max-w-sm text-tinta-suave md:text-right">
-              Fotos de obras executadas pela Dry Construct. Toque em uma foto para ampliar.
+              Fotos de obras executadas pela Dryconstruct. Toque em uma foto para ampliar.
             </p>
           </div>
 
@@ -125,7 +125,7 @@ export function Projects() {
                 <p className="mt-3 max-w-md text-white/70">Peça mais referências à nossa equipe pelo WhatsApp.</p>
               </div>
               <a
-                href={whatsappLink('Olá! Gostaria de ver mais referências de obras da Dry Construct.')}
+                href={whatsappLink('Olá! Gostaria de ver mais referências de obras da Dryconstruct.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex h-12 items-center gap-2 self-start rounded-md bg-verde-500 px-6 text-btn font-semibold text-marinho-900 transition-colors duration-200 hover:bg-verde-400"
@@ -155,7 +155,7 @@ export function Projects() {
               <Info className="mt-0.5 size-5 shrink-0 text-verde-700" aria-hidden="true" />
               <span>
                 <strong className="font-bold">Imagens ilustrativas.</strong> As fotos desta galeria são referências
-                visuais e não são obras executadas pela Dry Construct.
+                visuais e não são obras executadas pela Dryconstruct.
               </span>
             </p>
           </div>

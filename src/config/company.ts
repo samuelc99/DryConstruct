@@ -1,12 +1,12 @@
 /**
- * Informações comerciais centralizadas da Dry Construct.
+ * Informações comerciais centralizadas da Dryconstruct.
  *
  * ⚠ PENDENTE DE CONFIRMAÇÃO: WhatsApp e e-mail foram recuperados de uma captura
  * antiga do site (Web Archive, março/2025). Confirme com a empresa antes da
  * publicação definitiva e altere `contactConfirmed` para `true`.
  */
 export const company = {
-  name: 'Dry Construct',
+  name: 'Dryconstruct',
   tagline: 'Execuções em construções a seco',
   siteUrl: 'https://www.dryconstruct.com.br',
   location: {
@@ -30,6 +30,6 @@ export const company = {
 
 if (import.meta.env.DEV && !company.contactConfirmed) {
   console.info(
-    '[Dry Construct] Contatos (WhatsApp/e-mail) ainda não confirmados — veja src/config/company.ts',
+    '[Dryconstruct] Contatos (WhatsApp/e-mail) ainda não confirmados — veja src/config/company.ts',
   );
 }

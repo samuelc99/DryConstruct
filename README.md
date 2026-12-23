@@ -20,14 +20,12 @@ npm run admin:senha -- "senha"   # gera o hash da senha do painel ADD
 As galerias de Serviços e as Inspirações podem ser editadas pelo próprio site (botão **ADD**; a imagem principal de cada serviço, pelo botão **Trocar imagem**,
 com usuário e senha). Instruções de uso e de publicação na Vercel: **[PAINEL.md](PAINEL.md)**.
 
-## Antes de publicar
+## Pendências de conteúdo
 
 | Pendência | Onde |
 |---|---|
-| Confirmar WhatsApp **(41) 99910-8797** e e-mail **contato@dryconstruct.com.br** (vieram de uma captura antiga do site). Depois, mude `contactConfirmed` para `true`. | `src/config/company.ts` e o JSON-LD em `index.html` |
 | Informar as redes sociais (se houver) | `company.social` em `src/config/company.ts` |
 | Confirmar títulos e descrições das obras (escritos a partir do que aparece nas fotos) | `src/data/projects.ts` |
-| Configurar o painel ADD na Vercel (conta, senha e token do GitHub) | [PAINEL.md](PAINEL.md) |
 | Enviar mais fotos reais de obras | `assets-src/obras/` + `npm run images` + `src/data/projects.ts` |
 
 ## Design system

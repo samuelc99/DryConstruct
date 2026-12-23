@@ -1,9 +1,7 @@
 /**
  * Informações comerciais centralizadas da Dryconstruct.
  *
- * ⚠ PENDENTE DE CONFIRMAÇÃO: WhatsApp e e-mail foram recuperados de uma captura
- * antiga do site (Web Archive, março/2025). Confirme com a empresa antes da
- * publicação definitiva e altere `contactConfirmed` para `true`.
+ * WhatsApp e e-mail confirmados pela empresa em dezembro/2026.
  */
 export const company = {
   name: 'Dryconstruct',
@@ -25,7 +23,7 @@ export const company = {
     instagram: null as string | null,
     facebook: null as string | null,
   },
-  contactConfirmed: false,
+  contactConfirmed: true,
 } as const;
 
 if (import.meta.env.DEV && !company.contactConfirmed) {
